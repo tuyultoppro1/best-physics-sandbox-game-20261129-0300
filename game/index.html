@@ -1,0 +1,52 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Runtuh Yard — Sandbox Fisika 2D</title>
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<div id="app">
+  <header id="topbar">
+    <div id="brand">🏗️ RUNTUH YARD</div>
+    <div id="level-name">1 · Menara Merah</div>
+    <div id="stats">
+      <span id="score">Skor 0</span>
+      <span id="parts">Balok 0 / 26</span>
+      <span id="timer">0:00</span>
+      <span id="progress">Target 0/6</span>
+    </div>
+    <div id="top-buttons">
+      <button id="pause-btn">⏸ Jeda</button>
+      <button id="reset-btn">↺ Ulang</button>
+      <button id="sound-btn">🔊 Suara</button>
+    </div>
+  </header>
+
+  <div id="goal-bar"><span id="goal-text"></span></div>
+  <div id="level-tabs" title="Pilih halaman"></div>
+
+  <div id="stage">
+    <canvas id="yard" width="1280" height="800"></canvas>
+    <div id="toast"></div>
+    <div id="banner">
+      <div id="banner-title">🎉 LEVEL SELESAI!</div>
+      <div id="banner-score"></div>
+      <div id="banner-buttons">
+        <button id="next-level">Level Berikutnya →</button>
+        <button id="retry-level">Main Lagi</button>
+      </div>
+    </div>
+  </div>
+
+  <div id="toolbar" title="Perkakas bangun"></div>
+  <div id="hint"></div>
+  <footer id="help">
+    Mouse: klik untuk membangun · roda mouse / Q E memutar balok · seret dengan alat Pegang ·
+    tombol 1–7 ganti alat · P jeda · R ulang level · M suara · Semua berjalan offline, tanpa unduhan.
+  </footer>
+</div>
+<script type="module" src="src/main.js"></script>
+</body>
+</html>
